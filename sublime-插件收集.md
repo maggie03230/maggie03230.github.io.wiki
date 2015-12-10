@@ -27,13 +27,13 @@
 1. SublimeLinter:  
 `https://github.com/SublimeLinter/SublimeLinter3`  
 
-2. JS Format
+2. JS Format  
 `https://github.com/jdc0589/JsFormat`  
 
 3. SublimeAllAutocomplete  
 `https://github.com/alienhard/SublimeAllAutocomplete`  
 
-4. SublimeREPL: 在sublime中运行代码
+4. SublimeREPL: 在sublime中运行代码  
 `https://github.com/wuub/SublimeREPL`
 
 5. Trimmer: 自动去空格、符号  
