@@ -18,7 +18,7 @@
 4. SublimeEnhancements  
 `https://github.com/titoBouzout/SideBarEnhancements/tree/st3`  
 
-5. Docblock 打注释等方便  
+5. DocBlockr 打注释等方便  
 `https://github.com/spadgos/sublime-jsdocs`  
 
 6. pretty yaml  
