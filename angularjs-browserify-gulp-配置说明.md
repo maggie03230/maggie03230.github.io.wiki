@@ -71,7 +71,7 @@ gulp.task('bundle-dev', function() {
 
 若是新建项目，而不是修改原有项目，完全可以直接把starter搬下来，直接改，而不是像我一样一个文件一个文件往项目里加……这个项目的代码组织真是极好的。  
 
-3.jade  
+3.jade生成html  
   jade写起来简介，但是前端生成html就会变慢，故直接放在后端生成。故为了自动生成简便，我并未放在每个package包里。而是单独拎了个文件夹出来，方便生成。当js需要引用时，就指向外面的文件夹，于是我的文件夹目录是这样的：……擦不能放图……  
 ```
 app
@@ -89,4 +89,18 @@ app
 | |-views
 | | |- xx.jade
 
+```
+
+4.index.jade
+```
+doctype html
+html(ng-app="xxx") //-这个看自己在main.js里命名是啥
+  head
+    base(href="/") //-这个如果用ui-router的话一定要加啊……
+    meta(charset="UTF-8")
+  body(ng-controller="MainCtrl") //这个也是必须的
+    block content
+    //- script(src="/js/vendor.min.js") //鉴于库里的文件在bundle.js里都有so。。。注释了。
+    script(src="/js/bundle.js")  //生成出来的那个bundle
+    block footExt
 ```
