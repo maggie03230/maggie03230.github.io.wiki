@@ -16,7 +16,7 @@
   ……
   "devDependencies": {
     "apn": "~1.7.5",
-    "browserify-shim": "~3.8.22",
+    "browserify-shim": "~3.8.12",
     "gulp": "~3.8.10",
     "gulp-browserify": "~0.5.1",
     "gulp-changed": "~1.3.0",
