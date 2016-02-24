@@ -31,3 +31,8 @@ CSDN:
 
 开闭原则（OCP）：  
 [http://www.cnblogs.com/muzongyan/archive/2010/08/05/1793454.html](http://www.cnblogs.com/muzongyan/archive/2010/08/05/1793454.html)  
+
+##其它
+
+依赖注入那些事儿：  
+[http://blog.jobbole.com/97917/](http://blog.jobbole.com/97917/)  
