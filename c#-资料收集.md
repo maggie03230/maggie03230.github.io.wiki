@@ -36,3 +36,6 @@ CSDN:
 
 依赖注入那些事儿：  
 [http://blog.jobbole.com/97917/](http://blog.jobbole.com/97917/)  
+
+uml图：  
+[http://design-patterns.readthedocs.org/zh_CN/latest/read_uml.html](http://design-patterns.readthedocs.org/zh_CN/latest/read_uml.html)  
