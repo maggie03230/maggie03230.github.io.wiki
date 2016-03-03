@@ -5,6 +5,8 @@ CSDN:
 委托：  
 [http://blog.csdn.net/xiantian7/article/details/10586075](http://blog.csdn.net/xiantian7/article/details/10586075)  
 
+Mathf库：  
+[http://zhboy666666.iteye.com/blog/1679637](http://zhboy666666.iteye.com/blog/1679637)  
 
 ##设计模式：  
 中文：  
