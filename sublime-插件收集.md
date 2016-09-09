@@ -38,3 +38,10 @@
 
 5. Trimmer: 自动去空格、符号  
 `https://github.com/jonlabelle/Trimmer`  
+
+##四、使用技巧：
+* Ctrl + P 文件定位
+* Ctrl + ; 词语定位 #
+* Ctrl + R 函数定位 @ 
+* Ctrl + G 行号定位 :
+* 在文件夹中找到文件位置：在已经打开的文件的代码中右键，点击Reveal in Side Bar
