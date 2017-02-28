@@ -1,5 +1,5 @@
 标准shader 法线贴图使用方法
-[https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html](http://note.youdao.com/)
+[https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html](https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html)
 
 
 ## 简介&原理：
