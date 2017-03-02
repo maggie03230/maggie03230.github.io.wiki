@@ -71,7 +71,8 @@ Overlay | GUI、镜头光晕都使用这个
 在解释代码前需要了解此命令
 [https://docs.unity3d.com/Manual/SL-Blend.html](https://docs.unity3d.com/Manual/SL-Blend.html/)
 
-注释：SrcColor 为片元颜色，DstColor为目标颜色[已在颜色缓存的颜色]
+注释：SrcColor 为片元颜色，DstColor为目标颜色[已在颜色缓存的颜色]  
+
 语义 | 描述
 ---|---
 Blend Off | 关混合
@@ -80,6 +81,29 @@ Blend SrcFactor DstFactor, srcFactorA DstFactorA | 几乎同上[公式见下]，
 接 | Out.rgb = SrcFactor * SrcColor.rgb + DstFactor * DstColor.rgb  
 接 | Out.a = SrcFactorA * SrcColor.a + DstFactorA * DstColor.a  
 BlendOp BlendOperation | 颜色混合操作不仅有相加，而可以用其他的操作
+
+常用blend叠加因子
+```
+Blend SrcAlpha OneMinusSrcAlpha        //alpha blending
+Blend One OneMinusSrcAlpha             //premultiplied alpha blending
+Blend One One                          //additive
+Blend SrcAlpha One                     //additive blending
+Blend OneMinusDstColor One             //soft additive
+Blend DstColor    Zero                 //multiplicative
+Blend DstColor SrcColor                //2x multiplicative
+Blend Zero SrcAlpha                    //multiplicative blending for attenuation by the fragment's alpha
+
+```
+
+
+BlendOperation | 描述
+---|---
+Add |	Add source and destination together.
+Sub |	Subtract destination from source.
+RevSub |	Subtract source from destination.
+Min |	Use the smaller of source and destination.
+Max |	Use the larger of source and destination.
+
 
 ## 实现原理解析
 #### 1. 单面渲染
