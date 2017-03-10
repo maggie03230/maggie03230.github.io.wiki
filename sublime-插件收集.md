@@ -8,7 +8,9 @@
 
 
 
-##二、theme&display:  
+##二、theme&display: 
+0. theme - Spacefunk: [github](https://github.com/jasperjorna/ST-Spacefunk)  
+
 1. theme - centurion  
 
 2. jade
@@ -38,6 +40,12 @@
 
 5. Trimmer: 自动去空格、符号  
 [https://github.com/jonlabelle/Trimmer](https://github.com/jonlabelle/Trimmer)
+
+6. Unity3D
+
+7. Unity Shader
+
+8. Unity Completions
 
 ##四、使用技巧：
 * Ctrl + P 文件定位
