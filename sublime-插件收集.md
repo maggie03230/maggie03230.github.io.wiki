@@ -46,3 +46,7 @@
 * Ctrl + G 行号定位 :
 * 在文件夹中找到文件位置：在已经打开的文件的代码中右键，点击Reveal in Side Bar  
 [https://www.zybuluo.com/king/note/47271](https://www.zybuluo.com/king/note/47271)
+
+## 五、用的字体：
+* YaHei Consolas
+* Monaco Yahei
