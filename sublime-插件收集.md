@@ -9,7 +9,7 @@
 
 
 ##二、theme&display: 
-0. theme - Spacefunk: [github](https://github.com/jasperjorna/ST-Spacefunk)  
+0. theme - Spacefunk: [https://github.com/jasperjorna/ST-Spacefunk](https://github.com/jasperjorna/ST-Spacefunk)  
 
 1. theme - centurion  
 
@@ -17,29 +17,22 @@
 
 3. stylus
 
-4. SublimeEnhancements  
-`https://github.com/titoBouzout/SideBarEnhancements/tree/st3`  
+4. SublimeEnhancements [https://github.com/titoBouzout/SideBarEnhancements/tree/st3](https://github.com/titoBouzout/SideBarEnhancements/tree/st3)  
 
-5. DocBlockr 打注释等方便  
-`https://github.com/spadgos/sublime-jsdocs`  
+5. DocBlockr 打注释等方便 [https://github.com/spadgos/sublime-jsdocs](https://github.com/spadgos/sublime-jsdocs)  
 
 6. pretty yaml  
 
 ##三、js  
-1. SublimeLinter:  
-`https://github.com/SublimeLinter/SublimeLinter3`  
+1. SublimeLinter: [https://github.com/SublimeLinter/SublimeLinter3](https://github.com/SublimeLinter/SublimeLinter3)  
 
-2. JS Format  
-`https://github.com/jdc0589/JsFormat`  
+2. JS Format [https://github.com/jdc0589/JsFormat](https://github.com/jdc0589/JsFormat)  
 
-3. SublimeAllAutocomplete  
-`https://github.com/alienhard/SublimeAllAutocomplete`  
+3. SublimeAllAutocomplete [https://github.com/alienhard/SublimeAllAutocomplete](https://github.com/alienhard/SublimeAllAutocomplete)  
 
-4. SublimeREPL: 在sublime中运行代码  
-`https://github.com/wuub/SublimeREPL`
+4. SublimeREPL: 在sublime中运行代码 [https://github.com/wuub/SublimeREPL](https://github.com/wuub/SublimeREPL)
 
-5. Trimmer: 自动去空格、符号  
-[https://github.com/jonlabelle/Trimmer](https://github.com/jonlabelle/Trimmer)
+5. Trimmer: 自动去空格、符号 [https://github.com/jonlabelle/Trimmer](https://github.com/jonlabelle/Trimmer)
 
 6. Unity3D
 
@@ -56,5 +49,5 @@
 [https://www.zybuluo.com/king/note/47271](https://www.zybuluo.com/king/note/47271)
 
 ## 五、用的字体：
-* YaHei Consolas [link](http://download.csdn.net/download/u010719940/6553957)
+* YaHei Consolas [http://download.csdn.net/download/u010719940/6553957](http://download.csdn.net/download/u010719940/6553957)
 * Monaco Yahei
